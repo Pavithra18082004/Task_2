@@ -1,0 +1,33 @@
+# =============================================================================
+# Configuration for 7043SCN Task 2 — PPO Agent on Chef's Hat
+# Variant 6: Generative AI Augmentation (student ID 16392760 mod 7 = 6)
+# =============================================================================
+
+ppo:
+  learning_rate: 0.0003
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_epsilon: 0.2
+  ppo_epochs: 4
+  mini_batch_size: 64
+  entropy_beta: 0.01
+  value_loss_coef: 0.5
+
+training:
+  num_matches: 1000          # total matches for training
+  eval_matches: 200          # matches for evaluation
+  save_interval: 200         # save model every N matches
+  log_interval: 10           # log to CSV every N matches
+
+environment:
+  num_players: 4
+
+experiment:
+  seed: 42
+  experiment_id: "ppo_variant6_gen_ai"
+  # Variant 6 — Generative AI Augmentation
+  # When enabled, an LLM is queried to bias the action distribution.
+  # Set use_generative_augmentation: true and provide a valid llm_api_key.
+  use_generative_augmentation: false
+  llm_api_key: "YOUR_OPENAI_API_KEY"
+  llm_model: "gpt-4.1-mini"

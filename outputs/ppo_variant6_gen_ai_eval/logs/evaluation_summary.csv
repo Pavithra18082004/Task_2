@@ -1,0 +1,2 @@
+experiment_id,eval_matches,avg_reward,win_rate,pos_1,pos_2,pos_3,pos_4
+ppo_variant6_gen_ai,200,0.7175,0.12,24,108,63,5
